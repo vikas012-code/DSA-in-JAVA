@@ -1,4 +1,4 @@
-class Solution {
+class moveZeroes {
   public void moveZeroes(int[] nums) {
       int len = nums.length;
       int[] arr = new int[len];
